@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">UniFind Hub</string>
+
+    <!-- Registration -->
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_continue">Sign in to continue</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+
+    <!-- Main Activity -->
+    <string name="quick_actions">Quick Actions</string>
+    <string name="report_found_item">Report Found Item</string>
+    <string name="report_lost_item">Report Lost Item</string>
+    <string name="view_all_items">View All Items</string>
+    <string name="logout">Logout</string>
+    <string name="recent_activity">Recent Activity</string>
+
+    <!-- Common -->
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="done">Done</string>
+
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="no_data">No data available</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="success">Success!</string>
+
+    <!-- Validation Messages -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_weak_password">Password must be at least 6 characters</string>
+    <string name="title_activity_maps_view">MapsViewActivity</string>
+</resources>
